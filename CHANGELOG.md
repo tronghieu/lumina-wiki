@@ -5,13 +5,15 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
-## [1.16.0-next.0] - 2026-10-10
-
-> Preview build, published to the `next` dist-tag. `latest` is untouched.
-> Try it with `npx lumina-wiki@next install`.
+## [1.16.0] - 2026-12-23
 
 ### Added
 
+- Setup by your AI assistant: open your AI tool in a folder of documents and
+  paste the message from the README, or the link to the repository. The
+  assistant checks what your computer needs, sets up Lumina-Wiki, and shows
+  you a plan before it moves any document into place. The steps it follows
+  are in `docs/agent-install.md`.
 - Wiki viewer: `/lumi-view` starts a small local page and gives you its
   address. The page shows the wiki three ways: a map of the pages and how
   they relate, a list of every page, and a reader for the open page. Nothing
@@ -1392,7 +1394,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
-[Unreleased]: https://github.com/tronghieu/lumina-wiki/compare/v1.15.2...HEAD
+[Unreleased]: https://github.com/tronghieu/lumina-wiki/compare/v1.16.0...HEAD
+[1.16.0]: https://github.com/tronghieu/lumina-wiki/compare/v1.15.5...v1.16.0
+[1.15.5]: https://github.com/tronghieu/lumina-wiki/compare/v1.15.4...v1.15.5
+[1.15.4]: https://github.com/tronghieu/lumina-wiki/compare/v1.15.3...v1.15.4
+[1.15.3]: https://github.com/tronghieu/lumina-wiki/compare/v1.15.2...v1.15.3
 [1.15.2]: https://github.com/tronghieu/lumina-wiki/compare/v1.15.1...v1.15.2
 [1.15.1]: https://github.com/tronghieu/lumina-wiki/compare/v1.15.0...v1.15.1
 [1.15.0]: https://github.com/tronghieu/lumina-wiki/compare/v1.14.0...v1.15.0
