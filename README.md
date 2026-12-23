@@ -22,7 +22,7 @@ Lumina-Wiki gives your AI assistant a lasting workspace for study and research. 
 </p>
 
 <p align="center">
-  <a href="docs/user-guide/en.md">Start with the user guide</a>
+  <a href="https://lumina.luuhieu.me/en/">Website</a> · <a href="docs/user-guide/en.md">Start with the user guide</a>
 </p>
 
 <p align="center">

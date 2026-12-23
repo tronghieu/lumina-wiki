@@ -22,7 +22,7 @@ Lumina-Wiki 为你的 AI 助手提供一个长期用于学习和研究的工作�
 </p>
 
 <p align="center">
-  <a href="docs/user-guide/zh.md">从使用指南开始</a>
+  <a href="https://lumina.luuhieu.me/zh/">官网</a> · <a href="docs/user-guide/zh.md">从使用指南开始</a>
 </p>
 
 <p align="center">
