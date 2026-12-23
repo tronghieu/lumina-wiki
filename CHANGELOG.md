@@ -5,10 +5,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+## [1.16.1] - 2026-12-23
+
 ### Changed
 
-- The README links to the website, https://lumina.luuhieu.me, and the npm
-  page will point there from the next release.
+- The README and the npm page link to the website, https://lumina.luuhieu.me.
 
 ## [1.16.0] - 2026-12-23
 
@@ -1399,7 +1400,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
-[Unreleased]: https://github.com/tronghieu/lumina-wiki/compare/v1.16.0...HEAD
+[Unreleased]: https://github.com/tronghieu/lumina-wiki/compare/v1.16.1...HEAD
+[1.16.1]: https://github.com/tronghieu/lumina-wiki/compare/v1.16.0...v1.16.1
 [1.16.0]: https://github.com/tronghieu/lumina-wiki/compare/v1.15.5...v1.16.0
 [1.15.5]: https://github.com/tronghieu/lumina-wiki/compare/v1.15.4...v1.15.5
 [1.15.4]: https://github.com/tronghieu/lumina-wiki/compare/v1.15.3...v1.15.4
