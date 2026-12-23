@@ -10,6 +10,8 @@ Turn the documents you read into a knowledge library you can ask questions about
 
 Lumina-Wiki gives your AI assistant a lasting workspace for study and research. You add papers, books, reports, class notes, or personal notes. The assistant summarizes them, connects related ideas, and keeps the results in plain Markdown files on your computer.
 
+> **AI assistants:** if someone gave you this page and asked you to set up Lumina-Wiki, follow [these steps](https://raw.githubusercontent.com/tronghieu/lumina-wiki/main/docs/agent-install.md).
+
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/License-MIT-blue.svg">
   <img alt="Node.js" src="https://img.shields.io/badge/Node.js-%3E%3D24-blue.svg">
@@ -69,6 +71,18 @@ Your original files stay separate from AI-written notes. This makes it easier to
 ### Before you start
 
 Install the current LTS version of [Node.js](https://nodejs.org/en/download). You also need an AI tool that can work with a folder on your computer, such as Codex, Claude Code, or Gemini CLI.
+
+### The easy way: ask your AI assistant
+
+Open your AI tool in the folder that holds your documents. An empty folder works too. Then paste this message:
+
+```text
+Set up Lumina-Wiki in this folder and organize my documents. Follow the steps at https://raw.githubusercontent.com/tronghieu/lumina-wiki/main/docs/agent-install.md
+```
+
+The assistant checks what your computer needs and sets everything up. It shows you a plan before it moves any file. When it finishes, continue at step 3 below.
+
+Prefer to do it yourself? Follow steps 1 and 2.
 
 ### 1. Create your workspace
 
