@@ -5,6 +5,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- The README links to the website, https://lumina.luuhieu.me, and the npm
+  page will point there from the next release.
+
 ## [1.16.0] - 2026-12-23
 
 ### Added

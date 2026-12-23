@@ -22,7 +22,7 @@ Lumina-Wiki tạo cho trợ lý AI của bạn một không gian làm việc lâ
 </p>
 
 <p align="center">
-  <a href="docs/user-guide/vi.md">Bắt đầu với hướng dẫn sử dụng</a>
+  <a href="https://lumina.luuhieu.me/">Trang giới thiệu</a> · <a href="docs/user-guide/vi.md">Bắt đầu với hướng dẫn sử dụng</a>
 </p>
 
 <p align="center">
