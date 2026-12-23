@@ -33,3 +33,6 @@ _lumina/_state/
 .tmp
 
 media/
+
+# Design-thinking workspaces hold interview notes and private analytics.
+docs/design-thinking/
