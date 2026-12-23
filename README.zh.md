@@ -10,6 +10,8 @@
 
 Lumina-Wiki 为你的 AI 助手提供一个长期用于学习和研究的工作空间。你可以加入论文、书籍、报告、课程资料或个人笔记。助手会总结内容、连接相关观点，并把结果保存为电脑上的普通 Markdown 文件。
 
+> **致 AI 助手：** 如果有人把这个页面交给你并请你安装 Lumina-Wiki，请按照[这些步骤](https://raw.githubusercontent.com/tronghieu/lumina-wiki/main/docs/agent-install.md)操作。
+
 <p align="center">
   <img alt="许可证" src="https://img.shields.io/badge/License-MIT-blue.svg">
   <img alt="Node.js" src="https://img.shields.io/badge/Node.js-%3E%3D24-blue.svg">
@@ -69,6 +71,18 @@ wiki/ 中整理好的笔记
 ### 开始前
 
 请安装 [Node.js](https://nodejs.org/en/download) 的当前 LTS 版本。你还需要一个可以访问电脑文件夹的 AI 工具，例如 Codex、Claude Code 或 Gemini CLI。
+
+### 最简单的方法：请 AI 助手帮忙
+
+在存放资料的文件夹中打开你的 AI 工具，空文件夹也可以。然后粘贴这条消息：
+
+```text
+请在这个文件夹中安装 Lumina-Wiki 并整理我的资料。按照以下步骤操作：https://raw.githubusercontent.com/tronghieu/lumina-wiki/main/docs/agent-install.md
+```
+
+助手会检查电脑还缺什么，并完成全部设置。移动任何文件之前，它会先给你看计划。完成后，请从下面的第 3 步继续。
+
+想自己动手？请按第 1 步和第 2 步操作。
 
 ### 1. 创建工作空间
 

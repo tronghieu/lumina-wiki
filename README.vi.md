@@ -10,6 +10,8 @@ Biến những tài liệu bạn đọc thành một thư viện kiến thức c
 
 Lumina-Wiki tạo cho trợ lý AI của bạn một không gian làm việc lâu dài để học tập và nghiên cứu. Bạn đưa vào bài báo, sách, báo cáo, tài liệu học hoặc ghi chú cá nhân. Trợ lý sẽ tóm tắt, nối các ý liên quan và lưu kết quả thành những tệp Markdown ngay trên máy của bạn.
 
+> **Dành cho trợ lý AI:** nếu ai đó đưa bạn trang này và nhờ cài Lumina-Wiki, hãy làm theo [các bước này](https://raw.githubusercontent.com/tronghieu/lumina-wiki/main/docs/agent-install.md).
+
 <p align="center">
   <img alt="Giấy phép" src="https://img.shields.io/badge/License-MIT-blue.svg">
   <img alt="Node.js" src="https://img.shields.io/badge/Node.js-%3E%3D24-blue.svg">
@@ -69,6 +71,18 @@ Tài liệu gốc luôn tách riêng khỏi ghi chú do AI viết. Nhờ vậy, 
 ### Trước khi bắt đầu
 
 Cài bản LTS mới nhất của [Node.js](https://nodejs.org/en/download). Bạn cũng cần một công cụ AI có thể làm việc với thư mục trên máy, chẳng hạn Codex, Claude Code hoặc Gemini CLI.
+
+### Cách dễ nhất: nhờ trợ lý AI
+
+Mở công cụ AI trong thư mục đang chứa tài liệu của bạn. Thư mục trống cũng được. Rồi dán tin nhắn này:
+
+```text
+Cài Lumina-Wiki vào thư mục này và sắp xếp lại tài liệu của tôi. Làm theo các bước tại https://raw.githubusercontent.com/tronghieu/lumina-wiki/main/docs/agent-install.md
+```
+
+Trợ lý sẽ kiểm tra máy bạn cần gì và cài đặt mọi thứ. Nó cho bạn xem kế hoạch trước khi di chuyển bất kỳ tệp nào. Khi xong, hãy tiếp tục từ bước 3 bên dưới.
+
+Muốn tự làm? Hãy theo bước 1 và 2.
 
 ### 1. Tạo không gian làm việc
 
